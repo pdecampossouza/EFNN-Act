@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the original article when using this educational implementation."
+title: "EFNN-Act: Online Active Learning Playground"
+version: 0.1.0
+authors:
+  - family-names: "de Campos Souza"
+    given-names: "Paulo Vitor"
+preferred-citation:
+  type: article
+  title: "Online active learning for an evolving fuzzy neural classifier based on data density and specificity"
+  authors:
+    - family-names: "de Campos Souza"
+      given-names: "Paulo Vitor"
+    - family-names: "Lughofer"
+      given-names: "Edwin"
+  journal: "Neurocomputing"
+  volume: 512
+  start: 269
+  end: 286
+  year: 2022
+  doi: "10.1016/j.neucom.2022.09.133"

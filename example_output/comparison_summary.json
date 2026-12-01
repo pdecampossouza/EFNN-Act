@@ -1,0 +1,62 @@
+[
+  {
+    "theta": 1e-06,
+    "active_accuracy": 0.961574074074074,
+    "active_std": 0.009755234956345152,
+    "active_rate": 0.9990740740740741,
+    "random_accuracy": 0.962037037037037,
+    "random_std": 0.009036676525899625,
+    "random_rate": 0.9990740740740741,
+    "full_accuracy": 0.962037037037037,
+    "full_std": 0.009036676525899625,
+    "full_rate": 1.0
+  },
+  {
+    "theta": 0.001,
+    "active_accuracy": 0.9615740740740741,
+    "active_std": 0.0028912027770362854,
+    "active_rate": 0.6800925925925926,
+    "random_accuracy": 0.9601851851851851,
+    "random_std": 0.005258248468333568,
+    "random_rate": 0.6800925925925926,
+    "full_accuracy": 0.962037037037037,
+    "full_std": 0.009036676525899625,
+    "full_rate": 1.0
+  },
+  {
+    "theta": 0.003,
+    "active_accuracy": 0.9569444444444445,
+    "active_std": 0.004811252243246929,
+    "active_rate": 0.45231481481481484,
+    "random_accuracy": 0.9560185185185185,
+    "random_std": 0.011812361872382488,
+    "random_rate": 0.45231481481481484,
+    "full_accuracy": 0.962037037037037,
+    "full_std": 0.009036676525899625,
+    "full_rate": 1.0
+  },
+  {
+    "theta": 0.008,
+    "active_accuracy": 0.887962962962963,
+    "active_std": 0.048835461125850806,
+    "active_rate": 0.350462962962963,
+    "random_accuracy": 0.960648148148148,
+    "random_std": 0.00837182468519684,
+    "random_rate": 0.350462962962963,
+    "full_accuracy": 0.962037037037037,
+    "full_std": 0.009036676525899625,
+    "full_rate": 1.0
+  },
+  {
+    "theta": 0.02,
+    "active_accuracy": 0.8703703703703703,
+    "active_std": 0.04335321243929434,
+    "active_rate": 0.3236111111111111,
+    "random_accuracy": 0.9425925925925926,
+    "random_std": 0.023254385842359906,
+    "random_rate": 0.3236111111111111,
+    "full_accuracy": 0.962037037037037,
+    "full_std": 0.009036676525899625,
+    "full_rate": 1.0
+  }
+]

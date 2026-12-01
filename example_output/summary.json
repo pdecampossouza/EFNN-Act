@@ -1,0 +1,47 @@
+[
+  {
+    "seed": 42,
+    "policy": "active",
+    "theta": 0.003,
+    "neuron": "OR",
+    "accuracy": 0.9597222222222223,
+    "last100": 0.98,
+    "labels": 281,
+    "rate": 0.3902777777777778,
+    "initial_rules": 16,
+    "final_rules": 16,
+    "birth_queries": 185,
+    "nonbirth_queries": 96,
+    "samples": 720
+  },
+  {
+    "seed": 42,
+    "policy": "full",
+    "theta": 0.003,
+    "neuron": "OR",
+    "accuracy": 0.9708333333333333,
+    "last100": 0.99,
+    "labels": 720,
+    "rate": 1.0,
+    "initial_rules": 16,
+    "final_rules": 16,
+    "birth_queries": 185,
+    "nonbirth_queries": 535,
+    "samples": 720
+  },
+  {
+    "seed": 42,
+    "policy": "random",
+    "theta": 0.003,
+    "neuron": "OR",
+    "accuracy": 0.9444444444444444,
+    "last100": 0.97,
+    "labels": 281,
+    "rate": 0.3902777777777778,
+    "initial_rules": 16,
+    "final_rules": 16,
+    "birth_queries": 79,
+    "nonbirth_queries": 202,
+    "samples": 720
+  }
+]
